@@ -1,5 +1,8 @@
-# Claude Code Clone
+# Toy version of Claude Code
 This is a project I built on (boot.dev)['boot.dev']. It is an AI agent inspired by Claude Code but not exactly like it.
+
+> [!WARNING] 
+> Be cautious before using the code and giving the LLM the access to your file system. It is not very secure. 
 
 ## What is happening in this code?
 1. Functions folder
